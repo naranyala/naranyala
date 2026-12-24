@@ -4,6 +4,8 @@
 
 [orgs/KDE/repositories?q=sort%3Astars](https://github.com/orgs/KDE/repositories?q=sort%3Astars)
 
+[orgs/KDAB/repositories?q=sort%3Astars](https://github.com/orgs/KDAB/repositories?q=sort%3Astars)
+
 ### rust-focused orgs
 
 [orgs/RustAudio/repositories?q=sort%3Astars](https://github.com/orgs/RustAudio/repositories?q=sort%3Astars)
