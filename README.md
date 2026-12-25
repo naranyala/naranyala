@@ -14,6 +14,16 @@
 
 [orgs/rustgd/repositories?q=sort%3Astars](https://github.com/orgs/rustgd/repositories?q=sort%3Astars)
 
+### github repo search by language
+
+[gh/search?q=language%3AQML&type=repositories](https://github.com/search?q=language%3AQML&type=repositories)
+
+[gh/search?q=language%3AC&type=repositories](https://github.com/search?q=language%3AC&type=repositories)
+
+[gh/search?q=language%3ACPP&type=repositories](https://github.com/search?q=language%3ACPP&type=repositories)
+
+[gh/search?q=language%3ARust&type=repositories](https://github.com/search?q=language%3ARust&type=repositories)
+
 ### personal exploration
 
 [naranyala/awesome-native-clocks](https://github.com/naranyala/awesome-native-clocks)
