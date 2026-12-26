@@ -14,6 +14,8 @@
 
 [orgs/rustgd/repositories?q=sort%3Astars](https://github.com/orgs/rustgd/repositories?q=sort%3Astars)
 
+[orgs/rust-osdev/repositories?q=sort%3Astars](https://github.com/orgs/rust-osdev/repositories?q=sort%3Astars)
+
 ### github repo search by language
 
 [gh/search?q=language%3AQML&type=repositories](https://github.com/search?q=language%3AQML&type=repositories)
