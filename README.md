@@ -1,3 +1,9 @@
+### blood-related
+
+[anomalyco/blood/tree/dev/pkg](https://github.com/anomalyco/blood/tree/dev/pkg)
+
+[anomalyco/blood/tree/dev/std](https://github.com/anomalyco/blood/tree/dev/std)
+
 ### c/c++ orgs
 
 [orgs/GNOME/repositories?q=sort%3Astars](https://github.com/orgs/GNOME/repositories?q=sort%3Astars)
